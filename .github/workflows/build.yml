@@ -9,6 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -q NexBost.zip
+      - run: sed -i 's/ & / and /g' NexBost/app/src/main/res/layout/activity_main.xml
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
